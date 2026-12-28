@@ -1,0 +1,1 @@
+Read 44 bytes: Bed-104: HR=78 bpm, SpO2=98%, Status=NORMAL
