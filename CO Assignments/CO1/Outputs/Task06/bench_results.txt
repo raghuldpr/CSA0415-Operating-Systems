@@ -1,0 +1,74 @@
+=== 1 MB (1,048,576 B) Hospital Backup Copy Benchmark ===
+--- raw buf=1 (time only) ---
+mode=raw   buf=     1 wall_ms=2741.234
+
+real	0m2.744s
+user	0m1.061s
+sys	0m1.644s
+--- raw buf=512 ---
+mode=raw   buf=   512 wall_ms=6.841
+
+real	0m0.009s
+user	0m0.000s
+sys	0m0.009s
+ 52.75    0.043785          21      2049           write
+ 46.86    0.038896          18      2050           read
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         2           pread64
+100.00    0.083005          20      4135         1 total
+--- raw buf=4096 ---
+mode=raw   buf=  4096 wall_ms=1.922
+
+real	0m0.004s
+user	0m0.000s
+sys	0m0.004s
+ 56.35    0.005873          22       257           write
+ 40.33    0.004204          16       258           read
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         2           pread64
+100.00    0.010423          18       551         1 total
+--- raw buf=65536 ---
+mode=raw   buf= 65536 wall_ms=1.467
+
+real	0m0.007s
+user	0m0.003s
+sys	0m0.002s
+  0.00    0.000000           0        18           read
+  0.00    0.000000           0        17           write
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         2           pread64
+100.00    0.000000           0        71         1 total
+--- stdio buf=4096 ---
+mode=stdio buf=  4096 wall_ms=2.336
+
+real	0m0.005s
+user	0m0.005s
+sys	0m0.000s
+ 51.84    0.006493          25       257           write
+ 40.96    0.005130          19       258           read
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         2           pread64
+100.00    0.012525          22       553         1 total
+--- stdio buf=65536 ---
+mode=stdio buf= 65536 wall_ms=1.280
+
+real	0m0.004s
+user	0m0.000s
+sys	0m0.003s
+ 64.02    0.001055          32        32           write
+ 22.33    0.000368          20        18           read
+  0.00    0.000000           0         8           mmap
+  0.00    0.000000           0         2           pread64
+100.00    0.001648          18        88         1 total
+--- mmap buf=1048576 ---
+mode=mmap  buf=1048576 wall_ms=1.939
+
+real	0m0.004s
+user	0m0.000s
+sys	0m0.004s
+mode=mmap  buf=1048576 wall_ms=3.021
+ 31.20    0.000039          39         1           write
+  0.00    0.000000           0         1           read
+  0.00    0.000000           0        10           mmap
+  0.00    0.000000           0         2           pread64
+100.00    0.000125           2        44         1 total
