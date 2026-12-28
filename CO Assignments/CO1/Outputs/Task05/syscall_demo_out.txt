@@ -1,0 +1,1 @@
+PID=32378 wrote=36 read=36 payload=BED-104|HR=78bpm|SpO2=98%|BP=118/76
