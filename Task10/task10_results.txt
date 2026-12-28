@@ -1,0 +1,40 @@
+--- 1000 processes vs 1000 threads ---
+mode=fork N=1000 wall_ms=132.066 self_user_ms=2.503 self_sys_ms=83.750 maxrss_kb=384
+time_cmd fork: real=0.13 user=0.06 sys=0.08 maxrss_kb=512
+mode=thread_seq N=1000 wall_ms=40.752 self_user_ms=0.000 self_sys_ms=48.309 maxrss_kb=384
+time_cmd thread_seq: real=0.04 user=0.00 sys=0.04 maxrss_kb=512
+mode=thread_batch N=1000 wall_ms=35.260 self_user_ms=3.196 self_sys_ms=53.616 maxrss_kb=8576
+time_cmd thread_batch: real=0.03 user=0.00 sys=0.05 maxrss_kb=8576
+--- Task 10 strace -c copy on 1MB ---
+>>> strace 1MB buf=1
+mode=rw buf=1 read_calls=1048577 write_calls=1048576 elapsed_ms=111011.098
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 50.83   11.820782          11   1048577           write
+ 49.17   11.435207          10   1048578           read
+------ ----------- ----------- --------- --------- ----------------
+100.00   23.255989          11   2097155           total
+>>> strace 1MB buf=512
+mode=rw buf=512 read_calls=2049 write_calls=2048 elapsed_ms=207.246
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 51.13    0.020398           9      2049           write
+ 48.87    0.019493           9      2050           read
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.039891           9      4099           total
+>>> strace 1MB buf=4096
+mode=rw buf=4096 read_calls=257 write_calls=256 elapsed_ms=31.761
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 50.60    0.001098           4       257           write
+ 49.40    0.001072           4       258           read
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.002170           4       515           total
+>>> strace 1MB buf=65536
+mode=rw buf=65536 read_calls=17 write_calls=16 elapsed_ms=3.152
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 60.83    0.000351          20        17           write
+ 39.17    0.000226          12        18           read
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.000577          16        35           total
