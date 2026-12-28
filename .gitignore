@@ -1,0 +1,18 @@
+# Compiled binaries
+Task05/syscall_demo
+Task05/stdio_compare
+Task06/copy_buf_count
+Task06/copy_bench
+Task07/mini_shell
+Task07/mini_shell_buggy
+Task07/spawn_vs_fork
+Task10/fork_vs_thread
+
+# Generated large scratch files
+*.bin
+Task06/backup_copy.txt
+Task06/out_*.bin
+Task05/patient_note.txt
+Task07/redirected_good.txt
+Task07/redirected_buggy.txt
+__pycache__/
