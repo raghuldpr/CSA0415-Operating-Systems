@@ -1,0 +1,13 @@
+=== Task 9: 500 MB MRI Scan I/O Analysis ===
+
+[500 MiB (524,288,000 B)]
+  Interrupt-driven (1 IRQ / 4B word): 131,072,000 interrupts | CPU time @ 2.0 us/IRQ = 262.14 s
+  Interrupt-driven (1 IRQ / 8B word): 65,536,000 interrupts | CPU time @ 2.0 us/IRQ = 131.07 s
+  DMA (contiguous ring transfer):     1 completion interrupt | CPU time @ 2.0 us = 2.00 us
+  DMA (4 KB page scatter-gather):     128,000 descriptors (still 1 completion IRQ at end)
+
+[500 MB decimal (500,000,000 B)]
+  Interrupt-driven (1 IRQ / 4B word): 125,000,000 interrupts | CPU time @ 2.0 us/IRQ = 250.00 s
+  Interrupt-driven (1 IRQ / 8B word): 62,500,000 interrupts | CPU time @ 2.0 us/IRQ = 125.00 s
+  DMA (contiguous ring transfer):     1 completion interrupt | CPU time @ 2.0 us = 2.00 us
+  DMA (4 KB page scatter-gather):     122,070 descriptors (still 1 completion IRQ at end)
