@@ -12,8 +12,7 @@
 
 | File | Description |
 |---|---|
-| `OS_CO1_Assignment.pdf` | Completed assignment report (Colourful Academic digital edition) |
-| `OS_CO1_Assignment_Monochrome.pdf` | Completed assignment report (Print-ready strict monochrome edition) |
+| `OS_CO1_Assignment.pdf` | Completed assignment report (37 pages; monochrome academic prose with syntax-highlighted code and colour diagrams) |
 | `Source_Code/` | Executed C11 and Python programs for Tasks 5, 6, 7, 9, and 10 |
 | `Outputs/` | Verbatim captured program, `strace`, `time`, and calculation outputs |
 
