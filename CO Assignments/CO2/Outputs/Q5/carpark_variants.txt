@@ -1,0 +1,6 @@
+$ /tmp/carpark_variants 40 1 1
+cars=40 use_sem=1 use_mutex=1 -> served=40, peak=3 (slots=3), limit respected: yes
+$ /tmp/carpark_variants 40 0 1
+cars=40 use_sem=0 use_mutex=1 -> served=40, peak=40 (slots=3), limit respected: no
+$ /tmp/carpark_variants 500 1 0 0
+cars=500 use_sem=1 use_mutex=0 -> served=500, peak=1 (slots=3), limit respected: yes

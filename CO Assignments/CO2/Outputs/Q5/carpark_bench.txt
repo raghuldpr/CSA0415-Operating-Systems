@@ -1,0 +1,12 @@
+$ /tmp/carpark_bench
+=== Deployment Throughput: Global Lock vs Per-Level Lock vs Atomic ===
+Threads  Global (Mop/s)  Level (Mop/s) Atomic (Mop/s)
+1                 55.71          61.30          85.85
+4                 19.12          26.61          19.19
+16                17.71          47.84          15.92
+
+=== Entry+Exit Latency: Counting Semaphore vs Monitor (Condvar) ===
+Threads   Semaphore (ns/op)    Monitor (ns/op)
+1                      22.8               33.9
+4                     117.4               81.6
+16                    119.0              131.3

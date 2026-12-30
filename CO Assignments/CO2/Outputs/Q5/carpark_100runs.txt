@@ -1,0 +1,2 @@
+$ for i in {1..100}; do /tmp/carpark_todo; done | sort | uniq -c
+    100 cars served: 8, limit respected: yes
