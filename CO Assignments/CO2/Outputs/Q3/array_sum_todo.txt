@@ -1,0 +1,2 @@
+$ /tmp/array_sum_todo
+total = 500500 (expected 500500)

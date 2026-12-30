@@ -1,0 +1,18 @@
+$ /tmp/radar_tiles
+Calibrated tile workload: 4630548 iterations -> 16.12 ms per tile
+
+=== Weather-Radar 256-Tile Thread Pool Benchmark ===
+Configuration         Time (ms)   Speed-up
+Pool (1 thread)         4065.60      1.00x
+Pool (2 threads)        1970.46      2.06x
+Pool (4 threads)         997.17      4.08x
+Pool (8 threads)        1029.49      3.95x
+Pool (16 threads)        966.23      4.21x
+256 threads (1/tile)      1059.00      3.84x
+
+=== Unprotected Shared Counter Race (4 threads x 1,000,000) ===
+Run 1: observed = 1125905, expected = 4000000, lost = 2874095
+Run 2: observed = 1067275, expected = 4000000, lost = 2932725
+Run 3: observed = 1134104, expected = 4000000, lost = 2865896
+Run 4: observed = 1126378, expected = 4000000, lost = 2873622
+Run 5: observed = 1083919, expected = 4000000, lost = 2916081
