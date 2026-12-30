@@ -1,0 +1,23 @@
+$ ps -o pid,ppid,stat,cmd --ppid 14033 | head -n 15
+    PID    PPID STAT CMD
+  14035   14033 Z    [fork_50_zombie] <defunct>
+  14036   14033 Z    [fork_50_zombie] <defunct>
+  14037   14033 Z    [fork_50_zombie] <defunct>
+  14038   14033 Z    [fork_50_zombie] <defunct>
+  14039   14033 Z    [fork_50_zombie] <defunct>
+  14040   14033 Z    [fork_50_zombie] <defunct>
+  14041   14033 Z    [fork_50_zombie] <defunct>
+  14042   14033 Z    [fork_50_zombie] <defunct>
+  14043   14033 Z    [fork_50_zombie] <defunct>
+  14044   14033 Z    [fork_50_zombie] <defunct>
+  14045   14033 Z    [fork_50_zombie] <defunct>
+  14046   14033 Z    [fork_50_zombie] <defunct>
+  14047   14033 Z    [fork_50_zombie] <defunct>
+  14048   14033 Z    [fork_50_zombie] <defunct>
+
+$ grep -E "^(Name|State|Pid|PPid|Threads|VmSize|VmRSS):" /proc/14035/status
+Name:	fork_50_zombie
+State:	Z (zombie)
+Pid:	14035
+PPid:	14033
+Threads:	1

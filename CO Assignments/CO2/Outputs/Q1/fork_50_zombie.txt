@@ -1,0 +1,4 @@
+Parent PID: 14033 — forking 50 children (children sleep 30 s, parent delays wait() for 60 s)
+First 3 child PIDs: 14035, 14036, 14037 — parent sleeping 60 s without wait()
+Parent woke up — now calling waitpid() to reap zombies
+Reaped 50/50 zombie children cleanly

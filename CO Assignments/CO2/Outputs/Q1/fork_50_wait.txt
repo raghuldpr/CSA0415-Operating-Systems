@@ -1,0 +1,11 @@
+Parent PID: 13369 — forking 50 children (each sleeps 30 s)
+First 3 child PIDs: 13371, 13372, 13373
+Reaped child #1 (PID 13371) -> exit status 1
+Reaped child #2 (PID 13372) -> exit status 2
+Reaped child #3 (PID 13373) -> exit status 3
+Reaped child #4 (PID 13374) -> exit status 4
+Reaped child #5 (PID 13375) -> exit status 5
+... (middle children reaped) ...
+Reaped child #49 (PID 13419) -> exit status 49
+Reaped child #50 (PID 13420) -> exit status 50
+Total children reaped: 50/50

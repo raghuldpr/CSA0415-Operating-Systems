@@ -1,0 +1,6 @@
+$ ulimit -u
+63992
+$ /tmp/ctx_switch_bench
+Ping-pong iterations: 50000
+Average round-trip (2 context switches + 2 pipe syscalls): 26.88 us
+Estimated single process context switch + pipe overhead: 13.44 us

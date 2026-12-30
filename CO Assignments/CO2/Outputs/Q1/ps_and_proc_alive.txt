@@ -1,0 +1,25 @@
+$ ps -o pid,ppid,stat,cmd --ppid 13369 | head -n 15
+    PID    PPID STAT CMD
+  13371   13369 S    /tmp/fork_50_wait
+  13372   13369 S    /tmp/fork_50_wait
+  13373   13369 S    /tmp/fork_50_wait
+  13374   13369 S    /tmp/fork_50_wait
+  13375   13369 S    /tmp/fork_50_wait
+  13376   13369 S    /tmp/fork_50_wait
+  13377   13369 S    /tmp/fork_50_wait
+  13378   13369 S    /tmp/fork_50_wait
+  13379   13369 S    /tmp/fork_50_wait
+  13380   13369 S    /tmp/fork_50_wait
+  13381   13369 S    /tmp/fork_50_wait
+  13382   13369 S    /tmp/fork_50_wait
+  13383   13369 S    /tmp/fork_50_wait
+  13384   13369 S    /tmp/fork_50_wait
+
+$ grep -E "^(Name|State|Pid|PPid|Threads|VmSize|VmRSS):" /proc/13371/status
+Name:	fork_50_wait
+State:	S (sleeping)
+Pid:	13371
+PPid:	13369
+VmSize:	    2692 kB
+VmRSS:	     128 kB
+Threads:	1
