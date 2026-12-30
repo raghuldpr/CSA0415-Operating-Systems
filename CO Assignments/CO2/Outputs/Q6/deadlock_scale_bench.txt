@@ -1,0 +1,5 @@
+$ /tmp/deadlock_scale_bench
+=== Deadlock Detection Scaling Benchmark (m = 5 resource types) ===
+n=  10, m=5 | rand=   0.08 us | worst-case=     0.16 us | 1000 req/min=    0.16 ms/min | 1/min= 0.0002 ms/min
+n= 100, m=5 | rand=   0.55 us | worst-case=     7.31 us | 1000 req/min=    7.31 ms/min | 1/min= 0.0073 ms/min
+n=1000, m=5 | rand=   5.20 us | worst-case=   434.53 us | 1000 req/min=  434.53 ms/min | 1/min= 0.4345 ms/min
