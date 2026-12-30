@@ -1,0 +1,9 @@
+$ /tmp/srtf_smartphone
+Gantt: P1(0-1) P2(1-4) P4(4-6) P5(6-11) P3(11-18) P1(18-27)
+Process TAT WT RT
+P1       27 17  0
+P2        3  0  0
+P3       16  9  9
+P4        3  1  1
+P5        7  2  2
+Average TAT = 11.20, average WT = 5.80, average RT = 2.40

@@ -1,0 +1,81 @@
+$ /tmp/scheduler_eval
+FCFS Gantt: P1(0-10) P2(10-13) P3(13-20) P4(20-22) P5(22-27)
+=== FCFS (Context switches: 4) ===
+Job   Arr  Bur  TAT   WT   RT
+P1      0   10   10    0    0
+P2      1    3   12    9    9
+P3      2    7   18   11   11
+P4      3    2   19   17   17
+P5      4    5   23   18   18
+Averages: TAT = 16.40 ms, WT = 11.00 ms, RT = 11.00 ms
+
+SJF (Non-Preemptive) Gantt: P1(0-10) P4(10-12) P2(12-15) P5(15-20) P3(20-27)
+=== SJF (Non-Preemptive) (Context switches: 4) ===
+Job   Arr  Bur  TAT   WT   RT
+P1      0   10   10    0    0
+P2      1    3   14   11   11
+P3      2    7   25   18   18
+P4      3    2    9    7    7
+P5      4    5   16   11   11
+Averages: TAT = 14.80 ms, WT = 9.40 ms, RT = 9.40 ms
+
+SRTF Gantt: P1(0-1) P2(1-4) P4(4-6) P5(6-11) P3(11-18) P1(18-27)
+=== SRTF (Context switches: 5) ===
+Job   Arr  Bur  TAT   WT   RT
+P1      0   10   27   17    0
+P2      1    3    3    0    0
+P3      2    7   16    9    9
+P4      3    2    3    1    1
+P5      4    5    7    2    2
+Averages: TAT = 11.20 ms, WT = 5.80 ms, RT = 2.40 ms
+
+Preemptive Priority Gantt: P1(0-1) P2(1-4) P4(4-6) P1(6-15) P3(15-22) P5(22-27)
+=== Preemptive Priority (Context switches: 5) ===
+Job   Arr  Bur  TAT   WT   RT
+P1      0   10   15    5    0
+P2      1    3    3    0    0
+P3      2    7   20   13   13
+P4      3    2    3    1    1
+P5      4    5   23   18   18
+Averages: TAT = 12.80 ms, WT = 7.40 ms, RT = 6.40 ms
+
+RR (q=1) Gantt: P1(0-1) P2(1-2) P1(2-3) P3(3-4) P2(4-5) P4(5-6) P1(6-7) P5(7-8) P3(8-9) P2(9-10) P4(10-11) P1(11-12) P5(12-13) P3(13-14) P1(14-15) P5(15-16) P3(16-17) P1(17-18) P5(18-19) P3(19-20) P1(20-21) P5(21-22) P3(22-23) P1(23-24) P3(24-25) P1(25-26) P1(26-27)
+=== RR (q=1) (Context switches: 25) ===
+Job   Arr  Bur  TAT   WT   RT
+P1      0   10   27   17    0
+P2      1    3    9    6    0
+P3      2    7   23   16    1
+P4      3    2    8    6    2
+P5      4    5   18   13    3
+Averages: TAT = 17.00 ms, WT = 11.60 ms, RT = 1.20 ms
+
+RR (q=2) Gantt: P1(0-2) P2(2-4) P3(4-6) P1(6-8) P4(8-10) P5(10-12) P2(12-13) P3(13-15) P1(15-17) P5(17-19) P3(19-21) P1(21-23) P5(23-24) P3(24-25) P1(25-27)
+=== RR (q=2) (Context switches: 14) ===
+Job   Arr  Bur  TAT   WT   RT
+P1      0   10   27   17    0
+P2      1    3   12    9    1
+P3      2    7   23   16    2
+P4      3    2    7    5    5
+P5      4    5   20   15    6
+Averages: TAT = 17.80 ms, WT = 12.40 ms, RT = 2.80 ms
+
+RR (q=4) Gantt: P1(0-4) P2(4-7) P3(7-11) P4(11-13) P5(13-17) P1(17-21) P3(21-24) P5(24-25) P1(25-27)
+=== RR (q=4) (Context switches: 8) ===
+Job   Arr  Bur  TAT   WT   RT
+P1      0   10   27   17    0
+P2      1    3    6    3    3
+P3      2    7   22   15    5
+P4      3    2   10    8    8
+P5      4    5   21   16    9
+Averages: TAT = 17.20 ms, WT = 11.80 ms, RT = 5.00 ms
+
+RR (q=10) Gantt: P1(0-10) P2(10-13) P3(13-20) P4(20-22) P5(22-27)
+=== RR (q=10) (Context switches: 4) ===
+Job   Arr  Bur  TAT   WT   RT
+P1      0   10   10    0    0
+P2      1    3   12    9    9
+P3      2    7   18   11   11
+P4      3    2   19   17   17
+P5      4    5   23   18   18
+Averages: TAT = 16.40 ms, WT = 11.00 ms, RT = 11.00 ms
+

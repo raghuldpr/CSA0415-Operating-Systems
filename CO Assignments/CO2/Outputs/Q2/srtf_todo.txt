@@ -1,0 +1,8 @@
+$ /tmp/srtf_todo
+Gantt: P1(0-2) P2(2-4) P3(4-5) P2(5-7) P4(7-11) P1(11-16)
+Process TAT WT
+P1       16  9
+P2        5  1
+P3        1  0
+P4        6  2
+Average TAT = 7.00, average WT = 3.00
