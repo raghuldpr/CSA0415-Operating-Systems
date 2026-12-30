@@ -1,0 +1,8 @@
+$ /tmp/ipc_benchmark
+=== IPC Transfer Benchmark: Pipe vs POSIX Shared Memory ===
+Size            Pipe (ms)       SHM (ms)        Ratio
+  1 MB               1.28           0.95        1.36x
+ 10 MB               6.61           6.45        1.03x
+100 MB              56.43          60.69        0.93x
+
+SIGPIPE demo (reader closed, SIGPIPE ignored): write() = -1, errno = 32 (Broken pipe)

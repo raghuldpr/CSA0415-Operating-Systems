@@ -1,0 +1,3 @@
+$ timeout 2s /tmp/pipe_order_hang
+Parent waiting for EOF on up[0] without closing down[1]...
+[exit_code=124 (timed out: deadlocked)]

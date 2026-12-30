@@ -1,0 +1,2 @@
+$ /tmp/pipe_order_todo
+kitchen display: ORDER 101: 2 PIZZA, 1 SALAD
